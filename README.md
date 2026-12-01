@@ -17,7 +17,7 @@ I have 15+ years of enterprise experience building, modernizing and scaling back
 
 ## Legacy modernization
 
-In my professional work I have modernized a legacy VBA backend with .NET 6, removing 65% of redundant code, and reduced database access latency by 70% during heavy bulk operations on Azure SQL Database. I favor pragmatic architecture: for example, keeping a modular monolith instead of splitting into microservices too early, and documenting why.
+In my professional work I have moved a legacy VBA backend to .NET 6, bringing order to its architecture and code and raising input data quality with stricter validations that did not exist in the previous system. I have also resolved data access bottlenecks in heavy bulk operations on Azure SQL Database with optimized LINQ queries. I favor pragmatic architecture: for example, keeping a modular monolith instead of splitting into microservices too early, and documenting why.
 
 ## Current focus
 
