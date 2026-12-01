@@ -11,7 +11,7 @@ I have 15+ years of enterprise experience building, modernizing and scaling back
 - **Backend:** C#, .NET Framework 3.0–4.8, .NET 6/8, ASP.NET MVC, ASP.NET Core Web API, REST APIs, Entity Framework 6 / EF Core, LINQ, MediatR
 - **Architecture:** CQRS, Onion Architecture, Modular Monolith, Clean Code, SOLID
 - **Databases:** SQL Server (T-SQL, stored procedures, index tuning), Oracle, MySQL, SingleStore
-- **Data and BI:** Tableau, data pipelines, IBM SPSS Modeler, statistical analysis, data mining
+- **Data and BI:** Tableau, Stimulsoft, data pipelines, IBM SPSS Modeler, statistical analysis, data mining
 - **Cloud and DevOps:** Azure App Service, Azure SQL Database, Docker, GitHub Actions, Git, Windows Server RDS
 - **Testing:** xUnit, Moq, unit and integration testing
 
